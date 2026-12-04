@@ -18,7 +18,7 @@ ProjectX — прототип интернет-магазина на базе [E
 ## Скриншоты
 
 <p align="center">
-  <a href="/"><img src="/projectx-home.png" width="31%" alt="Главная страница ProjectX"></a>
+  <a href="/"><img src="/projectx-home.png" alt="Главная страница ProjectX"></a>
 </p>
 
 ### Возможности
