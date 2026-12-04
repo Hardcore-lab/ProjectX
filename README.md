@@ -237,6 +237,12 @@ backup or store data.
 > successfully, but it is not production-ready. The catalog, CMS content,
 > checkout configuration, and deployment settings need review before launch.
 
+## Screenshot
+
+<p align="center">
+  <a href="/"><img src="/projectx-home.png" alt="Главная страница ProjectX"></a>
+</p>
+
 ### Features
 
 - EverShop 1.2.2 storefront foundation;
